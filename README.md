@@ -7,6 +7,8 @@ Este proyecto presenta un dashboard interactivo desarrollado en Streamlit para e
 
 La aplicación permite analizar cómo se relaciona la esperanza de vida con algunos indicadores de salud, educación y desarrollo, a partir de los resultados obtenidos en el análisis exploratorio de datos de la Tarea 3.
 
+Se seleccionó este conjunto de datos porque reúne información de esperanza de vida e indicadores relacionados con la salud, la educación y el desarrollo de 193 países entre 2000 y 2015. Su estructura permite explorar tendencias y comparar diferentes condiciones de desarrollo, dando continuidad al análisis exploratorio realizado en la Tarea 3.
+
 ## Dashboard publicado
 
 Puedes explorar el tablero interactivo aquí:
