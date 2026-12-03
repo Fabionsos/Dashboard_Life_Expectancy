@@ -7,6 +7,12 @@ Este proyecto presenta un dashboard interactivo desarrollado en Streamlit para e
 
 La aplicación permite analizar cómo se relaciona la esperanza de vida con algunos indicadores de salud, educación y desarrollo, a partir de los resultados obtenidos en el análisis exploratorio de datos de la Tarea 3.
 
+## Dashboard publicado
+
+Puedes explorar el tablero interactivo aquí:
+
+[Ver Dashboard de Esperanza de Vida](https://dashboardlifeexpectancy-yhjjn65awezrc3legsiapl.streamlit.app/#esperanza-de-vida-en-el-mundo-una-mirada-a-la-salud-y-el-desarrollo)
+
 ## Objetivo
 
 Comunicar los principales resultados del análisis exploratorio mediante visualizaciones interactivas y filtros que faciliten la comprensión de los datos por parte de usuarios no especializados.
