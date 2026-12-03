@@ -13,6 +13,10 @@ Puedes explorar el tablero interactivo aquí:
 
 [Ver Dashboard de Esperanza de Vida](https://dashboardlifeexpectancy-yhjjn65awezrc3legsiapl.streamlit.app/#esperanza-de-vida-en-el-mundo-una-mirada-a-la-salud-y-el-desarrollo)
 
+## Captura del dashboard
+
+![Dashboard de esperanza de vida](Captura%20dashboard%201.png)
+
 ## Objetivo
 
 Comunicar los principales resultados del análisis exploratorio mediante visualizaciones interactivas y filtros que faciliten la comprensión de los datos por parte de usuarios no especializados.
