@@ -45,7 +45,7 @@ Comunicar los principales resultados del análisis exploratorio mediante visuali
 - Los países desarrollados presentan una esperanza de vida promedio cercana a los 79 años, mientras que en los países en desarrollo es de aproximadamente 67 años.
 - Se identificó una relación positiva entre los años de escolaridad y la esperanza de vida.
 - La esperanza de vida promedio aumentó durante el periodo analizado, pasando de aproximadamente 66,75 años en 2000 a 71,62 años en 2015.
-- - La prueba t de Welch identificó una diferencia estadísticamente significativa en la esperanza de vida promedio entre los países desarrollados y en desarrollo (t = 47,87; p < 0,001). Se analizaron 512 registros del grupo desarrollado y 2.416 del grupo en desarrollo.
+- La prueba t de Welch identificó una diferencia estadísticamente significativa en la esperanza de vida promedio entre los países desarrollados y en desarrollo (t = 47,87; p < 0,001). Se analizaron 512 registros del grupo desarrollado y 2.416 del grupo en desarrollo.
 - Se encontró una correlación positiva entre escolaridad y esperanza de vida (r = 0,752), lo que indica que mayores niveles de escolaridad se relacionan con una mayor esperanza de vida en el conjunto analizado.
 
 Estos resultados corresponden al análisis exploratorio realizado con el conjunto de datos original y no permiten establecer relaciones de causalidad.
