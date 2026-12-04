@@ -19,7 +19,7 @@ Puedes explorar el tablero interactivo aquí:
 
 ### Indicadores clave
 
-![Indicadores clave del dashboard](Captura%20dashboard%201.png)
+![Indicadores clave del dashboard](./Captura%20dashboard%201.png)
 
 ### Visualizaciones principales
 
