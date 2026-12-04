@@ -17,7 +17,13 @@ Puedes explorar el tablero interactivo aquí:
 
 ## Captura del dashboard
 
-![Dashboard de esperanza de vida](Captura%20dashboard%201.png)
+### Indicadores clave
+
+![Indicadores clave del dashboard](Captura%20dashboard%201.png)
+
+### Visualizaciones principales
+
+![Visualizaciones principales del dashboard](Captura%20dashboard%202.png)
 
 ## Objetivo
 
